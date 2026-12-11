@@ -1,4 +1,4 @@
-﻿# RealChatApplication
+# RealChatApplication
 
 A real-time chat application for instant communication.
 
